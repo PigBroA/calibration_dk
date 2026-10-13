@@ -4,7 +4,7 @@
 #include <opencv2/opencv.hpp>
 
 #ifdef HAVE_OPENCV_CCALIB
-#include <opencv2/ccalib/omnidir.hpp>
+// #include <opencv2/ccalib/omnidir.hpp>
 #else
 // cv::omnidir::distortPoints is declared here as a stub when
 // OpenCV is built without the ccalib module.
